@@ -22,7 +22,7 @@ class _CoursesPageState extends State<CoursesPage> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Courses'),
-        backgroundColor: Colors.white,
+        //backgroundColor: Colors.white,
         foregroundColor: Colors.black87,
         elevation: 0,
         actions: [
